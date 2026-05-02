@@ -1,3 +1,3 @@
-Building a matrix and filtering
+Building a matrix and filtering [[Tytuł|#Tytuł]]
 
 ## Tytuł
